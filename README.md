@@ -21,13 +21,5 @@ Biomedical Llama small language model trained from scratch with a custom BPE tok
 
 ---
 
-### Other Repos
-- [`MFA-Alignment-Assignment`](https://github.com/sunnypandey00/MFA-Alignment-Assignment) — forced speech alignment (MFA, G2P, numeric normalization)
-- [`sentiment-analysis-intel-unnati-2024-internship`](https://github.com/sunnypandey00/sentiment-analysis-intel-unnati-2024-internship) — Intel Unnati chipset review sentiment analysis
-- [`shl_agent`](https://github.com/sunnypandey00/shl_agent) — LLM agent & retrieval prototype
-- [`Loan-default-prediction-with-fastapi-end-point`](https://github.com/sunnypandey00/Loan-default-prediction-with-fastapi-end-point) — credit-risk ML served with FastAPI
-
----
-
 ### Stack
 `PyTorch` · `Transformers` · `vLLM` · `LangGraph` · `LangChain` · `MCP` · `NeMo Guardrails` · `FastAPI` · `pgvector` · `Redis` · `AWS` · `Modal` · `Docker`
